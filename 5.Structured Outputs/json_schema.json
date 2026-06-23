@@ -1,0 +1,27 @@
+{
+    "title":"student",
+    "desc": "schema about students",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "Name of the student"
+        },
+        "age": {
+            "type": "integer",
+            "description": "Age of the student"
+        },
+        "email": {
+            "type": "string",
+            "description": "Email of the student"
+        },
+        "cgpa": {
+            "type": "number",
+            "description": "CGPA of the student"
+        }
+    },
+    "required": [
+        "name",
+        "cgpa"
+    ]
+}

@@ -1,0 +1,7 @@
+HumanMessage: What is the capital of France
+AIMessage: The capital of France is Paris.
+HumanMessage: What is the capital of Germany
+AIMessage: The capital of Germany is Berlin.
+HumanMessage: What is your name?
+AIMessage: My name is M. I am a helpful AI assistant.
+
