@@ -23,5 +23,6 @@ chain2 = RunnableParallel({
     "tweet":RunnableSequence(prompt1 , model , parser),
     "linkedin_post":RunnableSequence(prompt2 , model , parser)
 })
-
+# RunnablePassthrough
+# RunnableLambda
 print(chain2.invoke({"topic": "Indian Elections"}))
